@@ -1,0 +1,352 @@
+{
+  "B|0.05|0.0": {
+    "spline": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    },
+    "odelsq": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.11184690725463042,
+          "auc_median": 0.9789473684210526
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    }
+  },
+  "C|0.05|0.01": {
+    "spline": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.06666666666666667
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.13815309274536958,
+          "auc_median": 0.6666666666666666
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    },
+    "odelsq": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    }
+  },
+  "C|0.05|0.05": {
+    "spline": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.07499999999999929,
+          "auc_median": 0.17543859649122806
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.18815309274537384,
+          "auc_median": 0.7333333333333333
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    },
+    "odelsq": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.11184690725463042,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.9736842105263158
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    }
+  },
+  "C|0.05|0.1": {
+    "spline": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.261846907254629,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.05000000000000071,
+          "auc_median": 0.0017543859649122807
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.07499999999999929,
+          "auc_median": 0.050877192982456146
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.03815309274537526,
+          "auc_median": 0.6666666666666666
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.05000000000000071,
+          "auc_median": 0.0017543859649122807
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.05000000000000071,
+          "auc_median": 0.0017543859649122807
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.05000000000000071,
+          "auc_median": 0.0017543859649122807
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    },
+    "odelsq": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.08684690725462829,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.986842105263158
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.03684690725462758,
+          "auc_median": 0.9605263157894737
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    }
+  },
+  "C|0.2|0.1": {
+    "spline": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.2118469072546283,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.13815309274536958,
+          "auc_median": 0.6
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.0
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    },
+    "odelsq": {
+      "n": 10,
+      "variance_baseline_eps_median": 0.011846907254629002,
+      "spike_count_baseline_eps_median": 0.08684690725462829,
+      "observation_mad_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        }
+      },
+      "reconstruction_residual_threshold": {
+        "1.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 1.0
+        },
+        "2.0": {
+          "eps_median_over_realizations_and_measures": 0.03684690725462758,
+          "auc_median": 0.986842105263158
+        },
+        "3.0": {
+          "eps_median_over_realizations_and_measures": 0.011846907254629002,
+          "auc_median": 0.9736842105263158
+        }
+      },
+      "note": "exploratory; k was not selected on training currents"
+    }
+  }
+}
