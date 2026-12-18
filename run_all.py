@@ -4,7 +4,7 @@
     python3 run_all.py --from 5   # restart at stage 5 (uses existing results/)
     python3 run_all.py --quick    # unit tests + stages that take minutes (no PINN training)
 
-Every stage is resumable: finished outputs are skipped. Progress is written to STATE.json and results/logs/.
+Every stage is resumable: finished outputs are skipped. Progress is written to STATE.json and results/log/.
 """
 import os, sys, subprocess, time
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -22,7 +22,8 @@ STAGES = [
                                                   [PY, "src/stage5_entropy_rec.py"]]),
     (6, "benchmark and hypotheses", [[PY, "src/stage6_benchmark.py"], [PY, "src/param_summary.py"],
                                       [PY, "src/snapshot_config.py"], [PY, "src/manuscript_numbers.py"]]),
-    (7, "figures and supplementary", [[PY, "src/figures.py"], [PY, "src/supplementary.py"]]),
+    (7, "figures and supplementary", [[PY, "src/figures.py"], [PY, "src/supplementary.py"],
+                                       [PY, "src/supplementary_figures.py"]]),
 ]
 QUICK = {0, 2, 3, 6, 7, 8}
 

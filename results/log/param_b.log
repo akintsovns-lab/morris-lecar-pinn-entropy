@@ -1,4 +1,4 @@
-/home/user/workspace/project/src/pinn_param.py:146: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+src/pinn_param.py:146: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
 Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
   rec = dict(stage="adam", it=it, t=time.time() - t0, **{k: float(T[:, i].mean()) for i, k in
 {'stage': 'adam', 'it': 0, 't': 78.70626020431519, 'data': 0.35655013462866625, 'resV': 0.8358208783687866, 'resw': 0.005588012150968236, 'ic': 0.03275597026210067}

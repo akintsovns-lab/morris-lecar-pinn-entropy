@@ -1,13 +1,15 @@
 # LIMITATIONS.md
 
-1. Одна параметризация модели Морриса–Лекара (SNIC, класс I); класс II (Хопф) не исследован.
-2. Окно реконструкции PINN 1000 мс (D-05): вблизи I_crit (критическое замедление, T ∝ (I − I_c)^(−1/2)) окно содержит 0–2 спайка; энтропии на нём не равны энтропиям длинного окна.
-3. Только CPU; небольшие сети (2 слоя × 20 нейронов на сегмент), смешанная точность (D-01).
-4. Сокращённая матрица сценариев (D-13) и сетка токов PINN (D-06).
-5. Основная PINN транcдуктивна (I известен, сеть на каждый ток); обобщение по току проверено отдельным параметрическим экспериментом.
-6. Архитектура PINN разработана в пилотах с доступом к эталону на четырёх токах (D-14); логи пилотов не сохранены.
-7. Конвенция «покой» (SD < 0.1 мВ → все энтропии = 0, D-08) вводит порог: при шуме реконструкции окон покоя перестают быть «покоем», направление скачка энтропии на переходе меняется (AUC → 0), хотя ε по |наклону| может оставаться малым. Чувствительность к порогу проверена только разведочно (D-23).
-8. Базовая линия ODE-LSQ запущена на 5 масках двух условий (D-19); при известных параметрах она точнее PINN — преимущество PINN при неизвестных параметрах не проверялось.
-9. При n = 10 реализаций и большом числе точных совпадений ε (детектор выдаёт один из немногих интервалов сетки) мощность критериев Уилкоксона ограничена; совпадения трактуются как «нет различий» по предрегистрированному правилу.
-10. Параметрическая PINN (t, I) → (V, w) при бюджете основного протокола не обобщает по току через порог (relL2 V на тестовых токах ≈ 0.14, w не восстановлена); выводы бенчмарка опираются только на транcдуктивную постановку.
-11. Под шумом сеть без физического остатка оставила в окнах покоя меньшие флуктуации, чем PINN, и сохранила направление скачка WPE/SpEn; преимущество физического остатка под шумом в этом бенчмарке не показано (оно есть без шума: точность V и оценка w).
+English translation of the original Russian list of limitations (translated 17 Dec 2026 for the code package; meaning unchanged). D-xx refers to DECISIONS.md.
+
+1. A single parametrization of the Morris–Lecar model (SNIC, class I); class II (Hopf) was not studied.
+2. PINN reconstruction window of 1000 ms (D-05): near I_crit (critical slowing down, T ∝ (I − I_c)^(−1/2)) the window contains 0–2 spikes; the entropies on it are not equal to the entropies of the long window.
+3. CPU only; small networks (2 layers × 20 neurons per segment), mixed precision (D-01).
+4. Reduced scenario matrix (D-13) and PINN current grid (D-06).
+5. The main PINN is transductive (I known, one network per current); generalization across currents was tested in a separate parametric experiment.
+6. The PINN architecture was developed in pilots with access to the reference at four currents (D-14); the pilot logs were not kept.
+7. The "rest" convention (SD < 0.1 mV → all entropies = 0, D-08) introduces a threshold: with reconstruction noise, rest windows are no longer "rest", and the direction of the entropy jump at the transition changes (AUC → 0), although ε by |slope| can remain small. The sensitivity to the threshold was checked only in an exploratory way (D-23).
+8. The ODE-LSQ baseline was run on 5 masks of two conditions (D-19); with known parameters it is more accurate than the PINN — the advantage of the PINN with unknown parameters was not tested.
+9. With n = 10 realizations and a large number of exact ties of ε (the detector returns one of a few grid intervals), the power of the Wilcoxon tests is limited; ties are treated as "no difference" by the pre-registered rule.
+10. The parametric PINN (t, I) → (V, w) with the budget of the main protocol does not generalize across currents through the threshold (relL2 V at the test currents ≈ 0.14, w not recovered); the conclusions of the benchmark rest only on the transductive setting.
+11. Under noise, the network without the physics residual left smaller fluctuations in the rest windows than the PINN and kept the direction of the WPE/SpEn jump; an advantage of the physics residual under noise is not shown in this benchmark (it exists without noise: accuracy of V and estimate of w).

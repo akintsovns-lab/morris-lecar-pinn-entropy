@@ -1,0 +1,137 @@
+== B_rho0.50_eta0.00_rep00_pinn
+  seed stored/rerun: 9000 / 9000
+  npz SHA-256 rerun 3cf02e85130c50aa3f9fea76429d2a93a1f33e4f5c433910791cbbe7c349a5b6
+  npz SHA-256 stored be2077292992df22853223bb89e70fafa92ef9001b60f296647befc370e204eb -> identical: False
+  wall time stored 785.2393386363983 s, rerun 404.3682150840759 s
+  run_json: 32 differing values, max relative difference 0.0132
+     Vc: max relative difference 8.46e-13
+     Vs: max relative difference 3.07e-12
+     data: max relative difference 0.0132
+     ic: max relative difference 0.00535
+     loss: max relative difference 0.00363
+     resV: max relative difference 0.00646
+     resw: max relative difference 0.00478
+  metrics: 363 differing values, max relative difference 6.03
+     amp_err: max relative difference 6.03
+     maxerr_V: max relative difference 0.161
+     nrmse_V: max relative difference 0.0276
+     peak_V_err: max relative difference 0.144
+     relL2_V: max relative difference 0.0276
+     relL2_w: max relative difference 0.0472
+     resV_rms: max relative difference 0.0295
+     resw_rms: max relative difference 0.0895
+     rmse_V: max relative difference 0.0276
+     rmse_w: max relative difference 0.0472
+     spectral_err: max relative difference 0.152
+     val_rmse: max relative difference 0.055
+  entropy_rec: 93 differing values, max relative difference 0.0368
+     PE: max relative difference 0.0368
+     SampEn: max relative difference 0.00384
+     SpEn: max relative difference 0.000147
+     WPE: max relative difference 0.000269
+     sd: max relative difference 0.00415
+== B_rho0.20_eta0.00_rep00_pinn
+  seed stored/rerun: 9000 / 9000
+  npz SHA-256 rerun 07d9fad9176d4a59a6f653892e456378226f412ddb63e4e00717c9faaa4bce9b
+  npz SHA-256 stored 068ba339150efc397657f775596f4eb0defd5c6507e4d1af7a19055dfdeb7097 -> identical: False
+  wall time stored 474.0380799770355 s, rerun 256.03472876548767 s
+  run_json: 32 differing values, max relative difference 0.013
+     Vc: max relative difference 2.39e-13
+     Vs: max relative difference 3.36e-12
+     data: max relative difference 0.00348
+     ic: max relative difference 0.013
+     loss: max relative difference 0.00548
+     resV: max relative difference 0.00926
+     resw: max relative difference 0.004
+  metrics: 365 differing values, max relative difference inf
+     amp_err: max relative difference 0.195
+     maxerr_V: max relative difference 0.118
+     nrmse_V: max relative difference 0.0162
+     peak_V_err: max relative difference 0.126
+     peak_time_err: max relative difference 0.5
+     period_relerr: max relative difference inf
+     relL2_V: max relative difference 0.0162
+     relL2_w: max relative difference 0.0294
+     resV_rms: max relative difference 0.02
+     resw_rms: max relative difference 0.0373
+     rmse_V: max relative difference 0.0162
+     rmse_w: max relative difference 0.0294
+     spectral_err: max relative difference 0.424
+     val_rmse: max relative difference 0.101
+  entropy_rec: 93 differing values, max relative difference 0.0862
+     PE: max relative difference 0.0862
+     SampEn: max relative difference 0.0037
+     SpEn: max relative difference 0.000185
+     WPE: max relative difference 0.000362
+     sd: max relative difference 0.00142
+== B_rho0.10_eta0.00_rep00_pinn
+  seed stored/rerun: 9000 / 9000
+  npz SHA-256 rerun 4b3777bb63994261e0aecfc935ac0f415ce77bc5c6b0c73596b192c6bddd3b60
+  npz SHA-256 stored e19944d143200bfe7069abca9c9c454ed4371ffca7a17438793ab52b499dac69 -> identical: False
+  wall time stored 384.4075379371643 s, rerun 189.07226705551147 s
+  run_json: 32 differing values, max relative difference 0.00534
+     Vc: max relative difference 4.45e-13
+     Vs: max relative difference 1.14e-11
+     data: max relative difference 0.00176
+     ic: max relative difference 0.00534
+     loss: max relative difference 0.000732
+     resV: max relative difference 0.000871
+     resw: max relative difference 0.00224
+  metrics: 363 differing values, max relative difference 67.2
+     amp_err: max relative difference 67.2
+     maxerr_V: max relative difference 0.00934
+     nrmse_V: max relative difference 0.0128
+     peak_V_err: max relative difference 0.13
+     relL2_V: max relative difference 0.0128
+     relL2_w: max relative difference 0.0225
+     resV_rms: max relative difference 0.0217
+     resw_rms: max relative difference 0.0358
+     rmse_V: max relative difference 0.0128
+     rmse_w: max relative difference 0.0225
+     spectral_err: max relative difference 0.054
+     val_rmse: max relative difference 0.0149
+  entropy_rec: 90 differing values, max relative difference 0.0027
+     SampEn: max relative difference 0.0027
+     SpEn: max relative difference 8.85e-05
+     WPE: max relative difference 0.000286
+     sd: max relative difference 0.00216
+== B_rho0.05_eta0.00_rep00_pinn
+  seed stored/rerun: 9000 / 9000
+  npz SHA-256 rerun 2240a90a4892a297839656f325861a8fd7024047fb5abdacb0124ffc2d17e731
+  npz SHA-256 stored e307cf55d014aa96eda0902c4d8b0ddc573e7973a1beb36213fea7d0a218c4fd -> identical: False
+  wall time stored 111.08699703216553 s, rerun 150.35918855667114 s
+  run_json: 32 differing values, max relative difference 0.0475
+     Vc: max relative difference 1.5e-12
+     Vs: max relative difference 6.3e-13
+     data: max relative difference 0.0475
+     ic: max relative difference 0.0127
+     loss: max relative difference 0.0355
+     resV: max relative difference 0.0123
+     resw: max relative difference 0.0163
+  metrics: 370 differing values, max relative difference 0.525
+     amp_err: max relative difference 0.518
+     maxerr_V: max relative difference 0.324
+     nrmse_V: max relative difference 0.227
+     peak_V_err: max relative difference 0.387
+     peak_time_err: max relative difference 0.5
+     period_relerr: max relative difference 0.5
+     relL2_V: max relative difference 0.227
+     relL2_w: max relative difference 0.0933
+     resV_rms: max relative difference 0.24
+     resw_rms: max relative difference 0.0575
+     rmse_V: max relative difference 0.227
+     rmse_w: max relative difference 0.0933
+     spectral_err: max relative difference 0.525
+     val_rmse: max relative difference 0.0901
+  entropy_rec: 95 differing values, max relative difference 0.0238
+     PE: max relative difference 0.0051
+     SampEn: max relative difference 0.0238
+     SpEn: max relative difference 0.00149
+     WPE: max relative difference 0.0218
+     sd: max relative difference 0.0176
+
+Headline (per realization, over the 34 test currents):
+  rho=0.50: median relL2_V stored 0.00137441, re-run 0.00139779; currents with different spike count: 0 []; quiescent flag changed: 0; largest absolute entropy difference: 0.00599
+  rho=0.20: median relL2_V stored 0.00159015, re-run 0.00159984; currents with different spike count: 0 []; quiescent flag changed: 0; largest absolute entropy difference: 0.0114
+  rho=0.10: median relL2_V stored 0.00163578, re-run 0.00164157; currents with different spike count: 0 []; quiescent flag changed: 0; largest absolute entropy difference: 0.000106
+  rho=0.05: median relL2_V stored 0.00207456, re-run 0.00208907; currents with different spike count: 0 []; quiescent flag changed: 0; largest absolute entropy difference: 0.00667

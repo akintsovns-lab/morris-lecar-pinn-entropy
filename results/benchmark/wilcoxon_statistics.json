@@ -1,0 +1,212 @@
+[
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "B",
+   0.5,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 1.0,
+  "p_stored": 1.0,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "B",
+   0.2,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 0.5,
+  "p_stored": 0.5,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "B",
+   0.1,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 0.5,
+  "p_stored": 0.5,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "B",
+   0.05,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 0.25,
+  "p_stored": 0.25,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.2,
+   0.01,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": null,
+  "p": 1.0,
+  "p_stored": 1.0,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.05,
+   0.01,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": null,
+  "p": 1.0,
+  "p_stored": 1.0,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.2,
+   0.05,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 1.0,
+  "p_stored": 1.0,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.05,
+   0.05,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 0.0,
+  "p": 0.001953125,
+  "p_stored": 0.001953125,
+  "p_holm_stored": 0.01953125
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.2,
+   0.1,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 7.0,
+  "p": 0.140625,
+  "p_stored": 0.140625,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H1",
+  "cond": [
+   "C",
+   0.05,
+   0.1,
+   "pinn"
+  ],
+  "n_pairs": 10,
+  "W": 2.0,
+  "p": 0.005859375,
+  "p_stored": 0.005859375,
+  "p_holm_stored": 0.052734375
+ },
+ {
+  "hypothesis": "H4",
+  "cond": [
+   "B",
+   0.1,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 40,
+  "W": 3.0,
+  "p": 0.4576140668763148,
+  "p_stored": 0.4576140668763148,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H4",
+  "cond": [
+   "B",
+   0.05,
+   0.0,
+   "pinn"
+  ],
+  "n_pairs": 40,
+  "W": 4.5,
+  "p": 0.8539232992870668,
+  "p_stored": 0.8539232992870668,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H4",
+  "cond": [
+   "C",
+   0.05,
+   0.01,
+   "pinn"
+  ],
+  "n_pairs": 40,
+  "W": 101.5,
+  "p": 0.8905886922058971,
+  "p_stored": 0.8905886922058971,
+  "p_holm_stored": 1.0
+ },
+ {
+  "hypothesis": "H4",
+  "cond": [
+   "C",
+   0.05,
+   0.05,
+   "pinn"
+  ],
+  "n_pairs": 40,
+  "W": 67.0,
+  "p": 0.09069166793290008,
+  "p_stored": 0.09069166793290008,
+  "p_holm_stored": 0.3627666717316003
+ },
+ {
+  "hypothesis": "H4",
+  "cond": [
+   "C",
+   0.05,
+   0.1,
+   "pinn"
+  ],
+  "n_pairs": 40,
+  "W": 99.5,
+  "p": 0.030979865960783313,
+  "p_stored": 0.030979865960783313,
+  "p_holm_stored": 0.15489932980391657
+ }
+]

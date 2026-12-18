@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
-FIG = os.path.join(ROOT, "figures"); os.makedirs(FIG, exist_ok=True)
+FIG = os.path.join(ROOT, "figures", "manuscript"); os.makedirs(FIG, exist_ok=True)
 RES = os.path.join(ROOT, "results")
 M = ["SampEn", "PE", "WPE", "SpEn"]
 COL = dict(SampEn="#1b6ca8", PE="#d1495b", WPE="#edae49", SpEn="#00798c")

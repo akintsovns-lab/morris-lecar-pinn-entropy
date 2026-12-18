@@ -1,4 +1,7 @@
-"""Supplementary material (Tables S1-S4, Figures S1-S3) generated from results/ only -> supplementary/"""
+"""Supplementary Tables S1-S4 generated from results/ only -> supplementary/ (Markdown).
+
+Figures S1-S3 are drawn only by src/supplementary_figures.py -> figures/supplementary/.
+"""
 import os, sys, json, glob, ast
 import numpy as np
 import matplotlib
@@ -72,6 +75,22 @@ def table_s3(BS):
         u = " | ".join(g(a[k + "_auc_median"], 3) for k in M)
         L.append(f"| {a['scenario']} | {a['rho']} | {a['eta']} | {a['variant']} | {a['n']} | {e} | {u} | "
                  f"{g(a.get('relL2_V_med_test'), 3)} | {g(a.get('relL2_w_med_test'), 3)} |")
+    # relL2 medians: over the realizations whose metrics are stored in results/metrics/ (may be fewer than n)
+    mf = {}
+    for f in sorted(glob.glob(os.path.join(RES, "metrics", "*.json"))):
+        t = os.path.basename(f)[:-5].split("_")
+        mf.setdefault((t[0], float(t[1][3:]), float(t[2][3:]), t[4]), []).append("_".join([t[3]] + t[5:]))
+    notes = []
+    for key, a in sorted(BS["conditions"].items()):
+        k = (a["scenario"], float(a["rho"]), float(a["eta"]), a["variant"])
+        v = a.get("relL2_V_med_test")
+        if v is not None and v == v and len(mf.get(k, [])) != a["n"]:
+            notes.append(f"{a['scenario']} {a['rho']} {a['eta']} {a['variant']}: n_L2 = {len(mf[k])} ({', '.join(mf[k])})")
+    n_ode = sum(1 for k, v in mf.items() if k[3] == "odelsq" for _ in v)
+    n_ode_all = sum(a["n"] for a in BS["conditions"].values() if a["variant"] == "odelsq")
+    L += ["", f"relL2 V and relL2 w are medians over the realizations whose metrics are stored in results/metrics/ "
+          f"(ODE-LSQ: {n_ode} of {n_ode_all} realizations); where this number n_L2 is smaller than n, "
+          "n refers to the entropy statistics: " + "; ".join(notes) + "."]
     open(os.path.join(OUT, "Table_S3_conditions.md"), "w").write("\n".join(L) + "\n")
 
 
@@ -92,87 +111,9 @@ def table_s4(BS):
     open(os.path.join(OUT, "Table_S4_tests.md"), "w").write("\n".join(L) + "\n")
 
 
-def fig_s1():
-    """Reconstructions at all test currents, one realization per sparsity level (rep 0)."""
-    from sparse import current_split
-    from train import load_ref
-    test = current_split()["test"]
-    tags = [f"B_rho{r:.2f}_eta0.00_rep00_pinn" for r in S["rho_levels"]]
-    tags = [t for t in tags if os.path.exists(os.path.join(RES, "pinn", t + ".npz"))]
-    if not tags:
-        return
-    fig, axs = plt.subplots(len(tags), len(test), figsize=(9, 1.5 * len(tags) + 0.4), sharex=True, squeeze=False)
-    for i, t in enumerate(tags):
-        z = np.load(os.path.join(RES, "pinn", t + ".npz"))
-        for j, I in enumerate(test):
-            ax = axs[i, j]; k = int(np.argmin(np.abs(z["I"] - I)))
-            tt, Vr, _ = load_ref(z["I"][k]); ax.plot(tt, Vr, color="k", lw=0.6)
-            ax.plot(z["t"], z["V"][k], color="#1b6ca8", lw=0.5, alpha=0.85)
-            if i == 0:
-                ax.set_title(f"I = {I:.2f}", fontsize=7)
-            if j == 0:
-                ax.set_ylabel(f"rho={t.split('_')[1][3:]}\nV (mV)", fontsize=7)
-            ax.tick_params(labelsize=6)
-    for ax in axs[-1]:
-        ax.set_xlabel("t (ms)", fontsize=7)
-    fig.suptitle("Figure S1. Reference (black) and PINN (blue) voltage at the test currents, Scenario B, realization 0", fontsize=8)
-    fig.tight_layout(); fig.savefig(os.path.join(OUT, "Figure_S1_reconstructions.png"), dpi=200); plt.close(fig)
-
-
-def fig_s2():
-    """Entropy curves of all methods (median over realizations) for the sparsest noisy condition."""
-    BS = json.load(open(os.path.join(RES, "benchmark", "benchmark_summary.json")))
-    I = np.array(BS["reference"]["I_34"]); Hr = BS["reference"]["H_ref_34"]
-    rows = json.load(open(os.path.join(RES, "benchmark", "realizations.json")))
-    conds = [("B", 0.05, 0.0), ("C", 0.05, 0.1)]
-    fig, axs = plt.subplots(len(conds), 4, figsize=(9, 4.2), squeeze=False)
-    for i, (sc, rho, eta) in enumerate(conds):
-        for j, k in enumerate(M):
-            ax = axs[i, j]; ax.plot(I, Hr[k], color="k", lw=1.2, label="reference")
-            for v in ("pinn", "spline", "odelsq", "dataonly", "noadapt"):
-                fs = sorted(glob.glob(os.path.join(RES, "entropy", "rec", f"{sc}_rho{rho:.2f}_eta{eta:.2f}_rep*_{v}.json")))
-                if not fs:
-                    continue
-                Hs = np.array([[json.load(open(f))[f"{x:.4f}"][k] for x in I] for f in fs])
-                ax.plot(I, np.median(Hs, 0), color=VCOL[v], lw=0.9, label=f"{v} (n={len(fs)})")
-            ax.axvline(BS["extra"]["I_crit"], color="grey", lw=0.6, ls="--")
-            ax.set_xlim(39.4, 41.2); ax.set_title(f"{k}: {sc}, rho={rho}, eta={eta}", fontsize=7)
-            if i == len(conds) - 1:
-                ax.set_xlabel("I (uA/cm2)")
-    axs[0, 0].legend(fontsize=5.5, frameon=False)
-    fig.suptitle("Figure S2. Median entropy curves near I_crit for all reconstruction methods", fontsize=8)
-    fig.tight_layout(); fig.savefig(os.path.join(OUT, "Figure_S2_entropy_methods.png"), dpi=200); plt.close(fig)
-
-
-def fig_s3():
-    """Training-loss histories of all PINN realizations (no selection)."""
-    fs = sorted(glob.glob(os.path.join(RES, "pinn", "*_pinn*.json")))
-    if not fs:
-        return
-    fig, axs = plt.subplots(1, 2, figsize=(8, 2.8))
-    for fn in fs:
-        d = json.load(open(fn)); h = d.get("history")
-        if isinstance(h, str):
-            try:
-                h = ast.literal_eval(h)
-            except Exception:
-                continue
-        if not h:
-            continue
-        it = np.cumsum([1] * len(h)); L = np.array([x.get("loss", np.nan) for x in h], float)
-        dat = np.array([x.get("data", np.nan) for x in h], float)
-        c = "#d1495b" if d.get("scenario") == "C" else ("#1b6ca8" if d.get("scenario") == "B" else "k")
-        axs[0].semilogy(it, L, color=c, lw=0.4, alpha=0.5); axs[1].semilogy(it, dat, color=c, lw=0.4, alpha=0.5)
-    axs[0].set_title("total loss (blue B, red C, black A)"); axs[1].set_title("data term")
-    for ax in axs:
-        ax.set_xlabel("logged checkpoint index")
-    fig.suptitle(f"Figure S3. Training histories of all {len(fs)} PINN realizations", fontsize=8)
-    fig.tight_layout(); fig.savefig(os.path.join(OUT, "Figure_S3_training.png"), dpi=200); plt.close(fig)
-
 
 if __name__ == "__main__":
     B = json.load(open(os.path.join(RES, "bifurcation.json")))
     BS = json.load(open(os.path.join(RES, "benchmark", "benchmark_summary.json")))
     table_s1(B); table_s2(); table_s3(BS); table_s4(BS)
-    fig_s1(); fig_s2(); fig_s3()
     print("supplementary written:", sorted(os.listdir(OUT)))
